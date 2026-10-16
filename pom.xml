@@ -11,7 +11,7 @@
 
   <name>MetaTrader API Java SDK</name>
   <description>Official Java client for MetaTrader API (https://www.metatraderapi.net): REST, WebSocket stream and provisioning for MT4 and MT5 accounts.</description>
-  <url>https://www.metatraderapi.net</url>
+  <url>https://www.metatraderapi.net/sdks/</url>
 
   <licenses>
     <license>
@@ -27,8 +27,15 @@
   </organization>
 
   <scm>
-    <url>https://www.metatraderapi.net</url>
+    <url>https://github.com/metatraderapi-dev/metatraderapi-java</url>
+    <connection>scm:git:https://github.com/metatraderapi-dev/metatraderapi-java.git</connection>
+    <developerConnection>scm:git:https://github.com/metatraderapi-dev/metatraderapi-java.git</developerConnection>
   </scm>
+
+  <issueManagement>
+    <system>GitHub</system>
+    <url>https://github.com/metatraderapi-dev/metatraderapi-java/issues</url>
+  </issueManagement>
 
   <developers>
     <developer>

@@ -1,5 +1,7 @@
 # MetaTrader API Java SDK
 
+[![Maven Central](https://img.shields.io/maven-central/v/net.metatraderapi/metatraderapi)](https://central.sonatype.com/artifact/net.metatraderapi/metatraderapi) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Official Java client for [MetaTrader API](https://www.metatraderapi.net): read and trade MetaTrader 4 and MetaTrader 5 accounts over HTTPS and WebSocket.
 
 - Java 17+, `java.net.http` for REST and WebSocket, Jackson for JSON (the only dependency).
@@ -211,6 +213,17 @@ mvn -B verify
 ```
 
 The unit tests run against a local mock HTTP server and a local mock WebSocket server. `LiveSmokeTest` runs only when `MTAPI_KEY` and `MTAPI_ID` are set (use a demo account); its only trade-path call is an order with volume 0, which is refused (HTTP 200 with `state != 10009`, or `400 TRADE_REQUEST_ERROR`).
+
+## Links
+
+- Website: https://www.metatraderapi.net
+- Quickstart: https://www.metatraderapi.net/docs/quickstart.md
+- Interactive API reference: https://app.metatraderapi.net/docs
+- Full docs in one file (for AI coding assistants): https://www.metatraderapi.net/llms-full.txt
+- Status: https://status.metatraderapi.net
+- Support: support@metatraderapi.net, Telegram https://t.me/apisupport_en
+
+Other official SDKs: [Python](https://github.com/metatraderapi-dev/metatraderapi-python), [Node.js / TypeScript](https://github.com/metatraderapi-dev/metatraderapi-node)
 
 ## License
 
